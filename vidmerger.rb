@@ -1,9 +1,9 @@
 class Vidmerger < Formula
   desc "Wrapper around ffmpeg which simlifies merging multiple videos 🎞"
   homepage "https://github.com/TGotwig/vidmerger"
-  url "https://github.com/tgotwig/vidmerger/releases/download/0.4.4/vidmerger-mac.tar.gz"
-  version "0.4.4"
-  sha256 "b105de527841ece536cea324a8757c1150a4a525acbc2da24b48a0082231df31"
+  url "https://github.com/tgotwig/vidmerger/releases/download/0.4.5/vidmerger-mac.tar.gz"
+  version "0.4.5"
+  sha256 "513cbc0c60fa1657ebf2360a81a8db47f1d5e893c0fef98d1023af144e23abbb"
 
   depends_on "ffmpeg"
 
